@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.59] - 2026-12-16
+
+### Added
+- Project page for urdr, an MCP server and CLI that correlates logs by business key and pseudonymizes them for LLM analysis, with six inline SVG figures and its cover: UR / DR lettering and the project's own emblem in the site's teal
+
+### Removed
+- Unused dependencies `tower`, `config`, `thiserror`, `notify` and `quick-xml`
+
 ## [0.2.58] - 2026-11-27
 
 ### Changed
@@ -477,7 +485,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Askama templates
 - PostgreSQL integration
 
-[Unreleased]: https://github.com/alnovis/nebula/compare/v0.2.57...HEAD
+[Unreleased]: https://github.com/alnovis/nebula/compare/v0.2.59...HEAD
+[0.2.59]: https://github.com/alnovis/nebula/compare/v0.2.58...v0.2.59
+[0.2.58]: https://github.com/alnovis/nebula/compare/v0.2.57...v0.2.58
 [0.2.57]: https://github.com/alnovis/nebula/compare/v0.2.56...v0.2.57
 [0.2.56]: https://github.com/alnovis/nebula/compare/v0.2.55...v0.2.56
 [0.2.55]: https://github.com/alnovis/nebula/compare/v0.2.54...v0.2.55

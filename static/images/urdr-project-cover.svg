@@ -1,0 +1,40 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0b1010; }
+    .text { fill: #dce1e1; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .subtitle { font-size: 16px; fill: #2ab5a6; font-weight: 500; letter-spacing: 0.08em; }
+  </style>
+
+  <rect class="bg" width="1200" height="630"/>
+
+  <!-- PROJECT label (right top) -->
+  <text x="1100" y="80" text-anchor="end" class="text subtitle">PROJECT</text>
+
+  <!-- URDR rotated -90deg -->
+  <g transform="translate(250, 315) rotate(-90)">
+    <text x="-165" y="0" text-anchor="start"
+      style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+             font-size: 220px; font-weight: 800; letter-spacing: 0.06em; fill: #848989">
+      U<tspan fill="#2ab5a6">R</tspan>
+    </text>
+    <text x="-165" y="210" text-anchor="start"
+      style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+             font-size: 220px; font-weight: 800; letter-spacing: 0.06em; fill: #848989">
+      <tspan fill="#dce1e1">D</tspan>R
+    </text>
+  </g>
+
+  <!-- Emblem (the project's own mark) -->
+  <svg x="637" y="102" width="486" height="486" viewBox="-7 0 120 120" opacity="0.85">
+    <g fill="none" stroke="#2ab5a6" stroke-width="8" stroke-linejoin="miter" stroke-linecap="butt">
+      <path d="M14 18 V43 L36 65 V102"/>
+      <path d="M53 18 V102"/>
+      <path d="M92 18 V43 L70 65 V102"/>
+    </g>
+  </svg>
+
+  <!-- Footer -->
+  <text x="100" y="610" class="text" style="font-size: 13px; fill: #868b8b">alnovis.io</text>
+  <text x="1100" y="610" text-anchor="end" class="text" style="font-size: 13px; fill: #868b8b">github.com/alnovis/urdr</text>
+
+</svg>
