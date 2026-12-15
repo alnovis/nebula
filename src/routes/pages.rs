@@ -80,7 +80,7 @@ pub async fn index(State(state): State<AppState>) -> Html<String> {
     let featured_projects: Vec<_> = content
         .featured_projects()
         .into_iter()
-        .take(3)
+        .take(4)
         .map(|p| {
             let cover_image = p
                 .metadata

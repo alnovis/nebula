@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- The home page shows up to four featured projects instead of three, so the two-column project grid has no empty cell
+
 ## [0.2.59] - 2026-12-16
 
 ### Added
