@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.60] - 2026-12-16
+
 ### Changed
 - The home page shows up to four featured projects instead of three, so the two-column project grid has no empty cell
 
@@ -488,7 +490,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Askama templates
 - PostgreSQL integration
 
-[Unreleased]: https://github.com/alnovis/nebula/compare/v0.2.59...HEAD
+[Unreleased]: https://github.com/alnovis/nebula/compare/v0.2.60...HEAD
+[0.2.60]: https://github.com/alnovis/nebula/compare/v0.2.59...v0.2.60
 [0.2.59]: https://github.com/alnovis/nebula/compare/v0.2.58...v0.2.59
 [0.2.58]: https://github.com/alnovis/nebula/compare/v0.2.57...v0.2.58
 [0.2.57]: https://github.com/alnovis/nebula/compare/v0.2.56...v0.2.57
