@@ -11,7 +11,6 @@ repository = "https://github.com/alnovis/nebula"
 # Web framework
 axum = { version = "0.7", features = ["macros"] }
 tokio = { version = "1", features = ["full"] }
-tower = "0.4"
 tower-http = { version = "0.5", features = ["fs", "trace", "cors", "compression-gzip"] }
 
 # Templates
@@ -30,7 +29,6 @@ pulldown-cmark = "0.10"
 syntect = "5"
 
 # Configuration
-config = "0.14"
 dotenvy = "0.15"
 
 # Logging
@@ -40,17 +38,10 @@ tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 # Utilities
 chrono = { version = "0.4", features = ["serde"] }
 uuid = { version = "1", features = ["v4", "serde"] }
-thiserror = "1"
 anyhow = "1"
-
-# File watching for development
-notify = "6"
 
 # RSS feed generation
 rss = "2"
-
-# Sitemap generation
-quick-xml = { version = "0.31", features = ["serialize"] }
 
 # HTTP client for Resend API and Turnstile verification
 reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json"] }
